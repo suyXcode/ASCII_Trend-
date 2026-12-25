@@ -19,6 +19,22 @@
 
 A sample video is included as `video.mp4`. Run the application to see it rendered as ASCII art in your terminal.
 
+## 🖼️ Before & After Preview
+
+See how ASCII Trend transforms a regular video into animated ASCII art directly inside your terminal.
+
+### Before — Original Video
+![Original Video](main.png)
+
+### After — ASCII Art Output
+![ASCII Art Output](image.png)
+
+> The application converts video frames into ASCII characters while preserving brightness, details, and approximate RGB colors.
+
+
+
+
+
 ## Requirements
 
 - Python 3.8+
