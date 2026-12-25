@@ -23,11 +23,11 @@ A sample video is included as `video.mp4`. Run the application to see it rendere
 
 See how ASCII Trend transforms a regular video into animated ASCII art directly inside your terminal.
 
-### Before — Original Video
-![Original Video](main.png)
+## 🖼️ Before & After Preview
 
-### After — ASCII Art Output
-![ASCII Art Output](image.png)
+| 🎬 Before — Original Video | ✨ After — ASCII Art Output |
+|:---:|:---:|
+| ![Before](main.png) | ![After](image.png) |
 
 > The application converts video frames into ASCII characters while preserving brightness, details, and approximate RGB colors.
 
